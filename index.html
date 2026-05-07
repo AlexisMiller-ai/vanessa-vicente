@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saúde e Estética Dra. Vanessa Vicente — Biomédica Esteta especializada em rejuvenescimento facial, corporal e procedimentos estéticos avançados. Rio Mar Trade Center, Pina, Recife-PE.">
+  <title>Dra. Vanessa Vicente — Saúde e Estética | Recife</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- HEADER FIXO                             -->
+  <!-- ═══════════════════════════════════════ -->
+  <header id="header" class="header">
+    <div class="header-inner container">
+
+      <!-- Logo -->
+      <a href="#inicio" class="logo" aria-label="Dra. Vanessa Vicente - Início">
+        <div class="logo-monogram">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1.2" fill="none"/>
+            <path d="M13 13L22 31L31 13" stroke="#C9A96E" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16 13L22 25L28 13" stroke="#C9A96E" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Dra. Vanessa Vicente</span>
+          <span class="logo-subtitle">Biomédica Esteta · Pina, Recife</span>
+        </div>
+      </a>
+
+      <!-- Menu Central -->
+      <nav class="nav-menu" id="navMenu" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#procedimentos" class="nav-link">Procedimentos</a></li>
+          <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+          <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA + Hamburguer -->
+      <div class="header-right">
+        <a href="#contato" class="btn btn-ghost header-cta">Agendar Consulta</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Overlay mobile -->
+    <div class="nav-overlay" id="navOverlay">
+      <nav class="nav-mobile" aria-label="Navegação mobile">
+        <ul>
+          <li><a href="#sobre" class="nav-mobile-link">Sobre</a></li>
+          <li><a href="#procedimentos" class="nav-mobile-link">Procedimentos</a></li>
+          <li><a href="#diferenciais" class="nav-mobile-link">Diferenciais</a></li>
+          <li><a href="#depoimentos" class="nav-mobile-link">Depoimentos</a></li>
+          <li><a href="#contato" class="nav-mobile-link">Contato</a></li>
+        </ul>
+        <a href="#contato" class="btn btn-gold nav-mobile-cta">Agendar Consulta</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- HERO SECTION                            -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="inicio" class="hero">
+    <!-- Canvas partículas -->
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+    <!-- Monograma fundo -->
+    <div class="hero-bg-monogram" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="100,5 185,52.5 185,147.5 100,195 15,147.5 15,52.5" stroke="#C9A96E" stroke-width="1" fill="none"/>
+        <path d="M60 60L100 140L140 60" stroke="#C9A96E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M72 60L100 120L128 60" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="container hero-inner">
+      <!-- Conteúdo Esquerda -->
+      <div class="hero-content fade-in">
+        <div class="hero-tag-line">
+          <div class="gold-line"></div>
+          <span class="tag-label">BIOMÉDICA ESTETA · RECIFE</span>
+        </div>
+        <h1 class="hero-title">Sua autoestima<br><em>com naturalidade</em></h1>
+        <p class="hero-subtitle">
+          Procedimentos estéticos avançados que unem ciência e beleza. Rejuvenescimento facial, corporal e bem-estar desde 2021. Rio Mar Trade Center, Pina — Recife.
+        </p>
+        <div class="hero-btns">
+          <a href="#contato" class="btn btn-gold">Agendar Minha Consulta</a>
+          <a href="#procedimentos" class="btn btn-ghost">Ver Procedimentos</a>
+        </div>
+        <div class="hero-credentials">
+          <div class="credential-item">
+            <i class="fas fa-gem" aria-hidden="true"></i>
+            <span>Biomédica Esteta</span>
+          </div>
+          <div class="credential-item">
+            <i class="fas fa-hospital" aria-hidden="true"></i>
+            <span>Enfermeira</span>
+          </div>
+          <div class="credential-item">
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <span>Desde 2021</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Foto Direita -->
+      <div class="hero-photo fade-in fade-in-delay">
+        <div class="photo-frame">
+          <div class="photo-border-l"></div>
+          <img src="vanessa.jpg" alt="Dra. Vanessa Vicente — Biomédica Esteta" class="hero-img" loading="eager" onerror="this.style.display='none'">
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- CREDENCIAIS / COUNTERS                  -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="counters-section" aria-label="Estatísticas">
+    <div class="gold-separator" aria-hidden="true"></div>
+    <div class="container">
+      <div class="counters-grid">
+        <div class="counter-item fade-in">
+          <span class="counter-number" data-target="2021" data-type="year">2021</span>
+          <span class="counter-label">Ano de Fundação</span>
+        </div>
+        <div class="counter-item fade-in">
+          <span class="counter-number" data-target="3134" data-suffix="+">0</span>
+          <span class="counter-label">Seguidores no Instagram</span>
+        </div>
+        <div class="counter-item fade-in">
+          <span class="counter-number" data-target="100" data-suffix="%">0</span>
+          <span class="counter-label">Comprometimento com Resultados</span>
+        </div>
+        <div class="counter-item fade-in">
+          <span class="counter-number" data-target="8" data-suffix="+">0</span>
+          <span class="counter-label">Procedimentos Especializados</span>
+        </div>
+      </div>
+    </div>
+    <div class="gold-separator" aria-hidden="true"></div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- SOBRE                                   -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="sobre" class="sobre-section">
+    <!-- Monograma fundo -->
+    <div class="section-bg-monogram" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="100,5 185,52.5 185,147.5 100,195 15,147.5 15,52.5" stroke="#C9A96E" stroke-width="1" fill="none"/>
+        <path d="M60 60L100 140L140 60" stroke="#C9A96E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="container sobre-inner">
+      <!-- Foto hexagonal -->
+      <div class="sobre-photo fade-in">
+        <div class="hex-frame">
+          <img src="vanessa-sobre.jpg" alt="Dra. Vanessa Vicente" loading="lazy" onerror="this.style.opacity='0'">
+        </div>
+        <div class="sobre-social">
+          <a href="https://instagram.com/dravanessavicente" target="_blank" rel="noopener" class="instagram-link">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+            @dravanessavicente ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Texto -->
+      <div class="sobre-content fade-in fade-in-delay">
+        <div class="section-tag-group">
+          <div class="gold-line"></div>
+          <span class="tag-label">SOBRE MIM</span>
+        </div>
+        <h2 class="section-title">Unindo Estética e<br>Saúde desde 2021</h2>
+        <p class="sobre-text">
+          Biomédica Esteta e Enfermeira, a Dra. Vanessa Vicente atua desde 2021 com uma visão única: unir o rigor científico da biomedicina com a arte da estética. Especializada em rejuvenescimento facial e corporal, oferece procedimentos personalizados que respeitam a naturalidade de cada paciente.
+        </p>
+
+        <div class="pilares-grid">
+          <div class="pilar-card">
+            <div class="pilar-icon"><i class="fas fa-microscope" aria-hidden="true"></i></div>
+            <h3 class="pilar-title">Ciência</h3>
+            <p>Formação biomédica aplicada à estética avançada</p>
+          </div>
+          <div class="pilar-card">
+            <div class="pilar-icon"><i class="fas fa-spa" aria-hidden="true"></i></div>
+            <h3 class="pilar-title">Naturalidade</h3>
+            <p>Resultados que realçam sua beleza real</p>
+          </div>
+          <div class="pilar-card">
+            <div class="pilar-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+            <h3 class="pilar-title">Saúde</h3>
+            <p>Estética com base clínica e segurança</p>
+          </div>
+        </div>
+
+        <a href="#contato" class="btn btn-gold">Agendar com a Dra. Vanessa</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- PROCEDIMENTOS                           -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="procedimentos" class="procedimentos-section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag-group centered">
+          <div class="gold-line"></div>
+          <span class="tag-label">PROCEDIMENTOS</span>
+        </div>
+        <h2 class="section-title centered">Tratamentos que transformam</h2>
+        <p class="section-subtitle">Cada procedimento personalizado para realçar sua autoestima com naturalidade</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs-wrapper fade-in">
+        <div class="tabs-nav" role="tablist">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="facial">Facial</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="corporal">Corporal</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="drenagem">Drenagem & Pós-Op</button>
+        </div>
+
+        <!-- ABA FACIAL -->
+        <div class="tab-panel active" id="tab-facial" role="tabpanel">
+          <div class="procedimentos-grid">
+
+            <article class="proc-card">
+              <div class="proc-monogram" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                  <path d="M14 14L22 30L30 14" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="proc-name">Rejuvenescimento Facial</h3>
+              <p class="proc-desc">Tratamentos avançados para devolver a juventude e vitalidade à sua pele, com técnicas que estimulam o colágeno natural.</p>
+              <div class="proc-line" aria-hidden="true"></div>
+            </article>
+
+            <article class="proc-card">
+              <div class="proc-monogram" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                  <path d="M14 14L22 30L30 14" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="proc-name">Embelezamento Facial</h3>
+              <p class="proc-desc">Harmonização e realce das suas features naturais, preservando sua essência com resultados discretos e sofisticados.</p>
+              <div class="proc-line" aria-hidden="true"></div>
+            </article>
+
+            <article class="proc-card">
+              <div class="proc-monogram" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                  <path d="M14 14L22 30L30 14" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="proc-name">Bioestimulador de Colágeno</h3>
+              <p class="proc-desc">Estimulação da produção natural de colágeno para pele mais firme, hidratada e com aparência saudável e jovem.</p>
+              <div class="proc-line" aria-hidden="true"></div>
+            </article>
+
+            <article class="proc-card">
+              <div class="proc-monogram" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                  <path d="M14 14L22 30L30 14" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="proc-name">PEIM — Secagem dos Vasinhos</h3>
+              <p class="proc-desc">Procedimento especializado para eliminar vasinhos indesejados, com resultados comprovados e sem deixar marcas.</p>
+              <div class="proc-line" aria-hidden="true"></div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ABA CORPORAL -->
+        <div class="tab-panel" id="tab-corporal" role="tabpanel">
+          <div class="procedimentos-grid">
+
+            <article class="proc-card">
+              <div class="proc-monogram" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                  <path d="M14 14L22 30L30 14" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="proc-name">Criolipólise</h3>
+              <p class="proc-desc">Eliminação localizada de gordura por congelamento, sem cirurgia, com resultados visíveis e duradouros para o contorno corporal.</p>
+              <div class="proc-line" aria-hidden="true"></div>
+            </article>
+
+            <article class="proc-card">
+              <div class="proc-monogram" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                  <path d="M14 14L22 30L30 14" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="proc-name">Remodelamento Corporal</h3>
+              <p class="proc-desc">Tecnologia avançada para reestruturar e firmar o corpo, redefinindo contornos com segurança e eficácia comprovada.</p>
+              <div class="proc-line" aria-hidden="true"></div>
+            </article>
+
+            <article class="proc-card">
+              <div class="proc-monogram" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                  <path d="M14 14L22 30L30 14" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="proc-name">Harmonização do Bumbum</h3>
+              <p class="proc-desc">Procedimento especializado para dar volume, definição e harmonia à região glútea com resultados naturais e seguros.</p>
+              <div class="proc-line" aria-hidden="true"></div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ABA DRENAGEM -->
+        <div class="tab-panel" id="tab-drenagem" role="tabpanel">
+          <div class="procedimentos-grid">
+
+            <article class="proc-card">
+              <div class="proc-monogram" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                  <path d="M14 14L22 30L30 14" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="proc-name">Drenagem Linfática</h3>
+              <p class="proc-desc">Técnica manual especializada para estimular o sistema linfático, reduzindo inchaço, melhorando circulação e bem-estar geral.</p>
+              <div class="proc-line" aria-hidden="true"></div>
+            </article>
+
+            <article class="proc-card">
+              <div class="proc-monogram" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+                  <path d="M14 14L22 30L30 14" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="proc-name">Drenagem Pós-operatório</h3>
+              <p class="proc-desc">Protocolo especializado para recuperação pós-cirúrgica, acelerando a cicatrização e garantindo melhores resultados finais.</p>
+              <div class="proc-line" aria-hidden="true"></div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="proc-cta fade-in">
+        <a href="#contato" class="btn btn-gold">Agendar Procedimento</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- DIFERENCIAIS                            -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="diferenciais" class="diferenciais-section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag-group centered">
+          <div class="gold-line"></div>
+          <span class="tag-label">POR QUE NOS ESCOLHER</span>
+        </div>
+        <h2 class="section-title centered">A excelência que você merece</h2>
+      </div>
+
+      <div class="diferenciais-grid">
+
+        <div class="diferencial-card fade-in">
+          <div class="diferencial-icon"><i class="fas fa-flask" aria-hidden="true"></i></div>
+          <h3 class="diferencial-title">Formação Científica</h3>
+          <p>Biomédica e Enfermeira — procedimentos com base clínica e segurança total em cada etapa do tratamento.</p>
+        </div>
+
+        <div class="diferencial-card fade-in">
+          <div class="diferencial-icon"><i class="fas fa-spa" aria-hidden="true"></i></div>
+          <h3 class="diferencial-title">Resultados Naturais</h3>
+          <p>Técnicas avançadas que respeitam a sua essência e naturalidade, realçando o que já existe em você.</p>
+        </div>
+
+        <div class="diferencial-card fade-in">
+          <div class="diferencial-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+          <h3 class="diferencial-title">Localização Premium</h3>
+          <p>Rio Mar Trade Center, Pina — o melhor de Recife, em um ambiente sofisticado pensado para você.</p>
+        </div>
+
+        <div class="diferencial-card fade-in">
+          <div class="diferencial-icon"><i class="fas fa-gem" aria-hidden="true"></i></div>
+          <h3 class="diferencial-title">Atendimento Personalizado</h3>
+          <p>Cada paciente recebe atenção exclusiva e protocolo individual desenvolvido para as suas necessidades.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- DEPOIMENTOS                             -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="depoimentos" class="depoimentos-section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag-group centered">
+          <div class="gold-line"></div>
+          <span class="tag-label">DEPOIMENTOS</span>
+        </div>
+        <h2 class="section-title centered">Resultados que falam por si</h2>
+      </div>
+
+      <div class="depoimentos-grid">
+
+        <article class="depo-card fade-in">
+          <div class="depo-quote" aria-hidden="true">"</div>
+          <div class="depo-stars" aria-label="5 estrelas">
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+          </div>
+          <blockquote class="depo-text">
+            Fiquei livre dos vasinhos! Um trabalho incrível, resultado que me deixou muito feliz e satisfeita.
+          </blockquote>
+          <footer class="depo-author">
+            <span class="depo-name">Ana L.</span>
+            <span class="depo-proc">PEIM - Secagem dos Vasinhos</span>
+          </footer>
+        </article>
+
+        <article class="depo-card fade-in">
+          <div class="depo-quote" aria-hidden="true">"</div>
+          <div class="depo-stars" aria-label="5 estrelas">
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+          </div>
+          <blockquote class="depo-text">
+            Excelente profissional. Atendimento personalizado, lugar super aconchegante — você se sente em casa.
+          </blockquote>
+          <footer class="depo-author">
+            <span class="depo-name">Cristina A.</span>
+            <span class="depo-proc">Procedimento Estético</span>
+          </footer>
+        </article>
+
+        <article class="depo-card fade-in">
+          <div class="depo-quote" aria-hidden="true">"</div>
+          <div class="depo-stars" aria-label="5 estrelas">
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+            <i class="fas fa-star" aria-hidden="true"></i>
+          </div>
+          <blockquote class="depo-text">
+            Clínica maravilhosa. A Dra. Vanessa é excelente no seu trabalho!
+          </blockquote>
+          <footer class="depo-author">
+            <span class="depo-name">Betinha V.</span>
+            <span class="depo-proc">Avaliação Geral</span>
+          </footer>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- INSTAGRAM                               -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="instagram-section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag-group centered">
+          <div class="gold-line"></div>
+          <span class="tag-label">SIGA NO INSTAGRAM</span>
+        </div>
+        <h2 class="section-title centered">@dravanessavicente</h2>
+        <p class="section-subtitle">Acompanhe resultados e novidades</p>
+      </div>
+
+      <div class="insta-grid fade-in">
+
+        <!-- Foto 1: Antes e depois feminino -->
+        <div class="insta-item">
+          <img src="antes-depois-feminino.webp" alt="Resultado: Rejuvenescimento Facial - Antes e Depois" loading="lazy">
+          <div class="insta-overlay">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <!-- Foto 2: Antes e depois masculino -->
+        <div class="insta-item">
+          <img src="antes-depois-masculino.webp" alt="Resultado: Homem - Gerenciamento do Envelhecimento" loading="lazy">
+          <div class="insta-overlay">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <!-- Foto 3: Foto da Dra. Vanessa -->
+        <div class="insta-item">
+          <img src="vanessa.jpg" alt="Dra. Vanessa Vicente — Eu não começo com procedimentos, começo com análise" loading="lazy">
+          <div class="insta-overlay">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <!-- Vídeo 1: Sorriso Gengival -->
+        <div class="insta-item insta-video-item" data-video="video-sorriso-gengival.mp4">
+          <video class="insta-video" src="video-sorriso-gengival.mp4" muted loop playsinline preload="metadata" aria-label="Tratamento para Sorriso Gengival com Botox"></video>
+          <div class="insta-video-play" aria-hidden="true">
+            <i class="fas fa-play"></i>
+          </div>
+          <div class="insta-video-badge" aria-hidden="true">
+            <i class="fas fa-video"></i>
+          </div>
+          <div class="insta-overlay">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <!-- Vídeo 2: Clínica / Consulta -->
+        <div class="insta-item insta-video-item" data-video="video-clinica.mp4">
+          <video class="insta-video" src="video-clinica.mp4" muted loop playsinline preload="metadata" aria-label="Nossa clínica está esperando você — agende sua consulta"></video>
+          <div class="insta-video-play" aria-hidden="true">
+            <i class="fas fa-play"></i>
+          </div>
+          <div class="insta-video-badge" aria-hidden="true">
+            <i class="fas fa-video"></i>
+          </div>
+          <div class="insta-overlay">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <!-- Foto 6: Botox / Autoestima é poder -->
+        <div class="insta-item">
+          <img src="vanessa-botox.jpg" alt="Autoestima é poder — Toxina Botulínica" loading="lazy">
+          <div class="insta-overlay">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="insta-cta fade-in">
+        <a href="https://instagram.com/dravanessavicente" target="_blank" rel="noopener" class="btn btn-ghost">
+          <i class="fab fa-instagram" aria-hidden="true"></i>
+          Seguir no Instagram ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- CONTATO / FORMULÁRIO                    -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="contato" class="contato-section">
+    <div class="gold-separator" aria-hidden="true"></div>
+
+    <!-- Monograma fundo -->
+    <div class="section-bg-monogram contato-mono" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="100,5 185,52.5 185,147.5 100,195 15,147.5 15,52.5" stroke="#C9A96E" stroke-width="1" fill="none"/>
+        <path d="M60 60L100 140L140 60" stroke="#C9A96E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-tag-group centered">
+          <div class="gold-line"></div>
+          <span class="tag-label">AGENDE SUA CONSULTA</span>
+        </div>
+        <h2 class="section-title centered">Dê o primeiro passo para<br><em>a sua transformação</em></h2>
+      </div>
+
+      <div class="contato-inner">
+
+        <!-- Informações -->
+        <div class="contato-info fade-in">
+          <div class="contato-monogram">
+            <svg width="64" height="64" viewBox="0 0 44 44" fill="none">
+              <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1" fill="none"/>
+              <path d="M13 13L22 31L31 13" stroke="#C9A96E" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M16 13L22 25L28 13" stroke="#C9A96E" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+            </svg>
+          </div>
+          <h3 class="contato-name">Dra. Vanessa Vicente</h3>
+          <div class="gold-separator-sm" aria-hidden="true"></div>
+
+          <ul class="contato-list">
+            <li>
+              <i class="fas fa-location-dot" aria-hidden="true"></i>
+              <span>Rio Mar Trade Center — Pina, Recife-PE</span>
+            </li>
+            <li>
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              <a href="https://wa.me/5581982692248" target="_blank" rel="noopener">(81) 98269-2248</a>
+            </li>
+            <li>
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+              <a href="https://instagram.com/dravanessavicente" target="_blank" rel="noopener">@dravanessavicente</a>
+            </li>
+            <li>
+              <i class="fas fa-gem" aria-hidden="true"></i>
+              <span>Biomédica Esteta | Enfermeira</span>
+            </li>
+            <li>
+              <i class="fas fa-clock" aria-hidden="true"></i>
+              <span>Seg a Sex · consultar disponibilidade</span>
+            </li>
+          </ul>
+
+          <a href="https://wa.me/5581982692248" target="_blank" rel="noopener" class="btn btn-gold btn-whatsapp-main">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            Chamar no WhatsApp
+          </a>
+        </div>
+
+        <!-- Formulário -->
+        <div class="contato-form-wrapper fade-in fade-in-delay">
+          <p class="form-subtitle">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+            Resposta rápida pelo WhatsApp
+          </p>
+
+          <div class="contato-form" id="agendamentoForm">
+            <div class="form-group">
+              <label for="nome" class="form-label">Nome completo *</label>
+              <input type="text" id="nome" name="nome" class="form-input" placeholder="Seu nome completo" required autocomplete="name">
+            </div>
+
+            <div class="form-group">
+              <label for="telefone" class="form-label">Telefone / WhatsApp *</label>
+              <input type="tel" id="telefone" name="telefone" class="form-input" placeholder="(XX) XXXXX-XXXX" required autocomplete="tel">
+            </div>
+
+            <div class="form-group">
+              <label for="procedimento" class="form-label">Procedimento de interesse *</label>
+              <select id="procedimento" name="procedimento" class="form-input form-select" required>
+                <option value="" disabled selected>Selecione o procedimento</option>
+                <option value="Rejuvenescimento Facial">Rejuvenescimento Facial</option>
+                <option value="Embelezamento Facial">Embelezamento Facial</option>
+                <option value="Bioestimulador de Colágeno">Bioestimulador de Colágeno</option>
+                <option value="Criolipólise">Criolipólise</option>
+                <option value="Remodelamento Corporal">Remodelamento Corporal</option>
+                <option value="Harmonização do Bumbum">Harmonização do Bumbum</option>
+                <option value="Drenagem Pós-operatório">Drenagem Pós-operatório</option>
+                <option value="Drenagem Linfática">Drenagem Linfática</option>
+                <option value="PEIM - Secagem dos Vasinhos">PEIM - Secagem dos Vasinhos</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="origem" class="form-label">Como nos conheceu?</label>
+              <select id="origem" name="origem" class="form-input form-select">
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="Google">Google</option>
+                <option value="Instagram">Instagram</option>
+                <option value="Indicação">Indicação</option>
+                <option value="Outro">Outro</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem" class="form-label">Mensagem (opcional)</label>
+              <textarea id="mensagem" name="mensagem" class="form-input form-textarea" placeholder="Dúvidas, informações adicionais..." rows="3"></textarea>
+            </div>
+
+            <button type="button" class="btn btn-gold btn-full" id="btnAgendar">
+              Solicitar Agendamento
+            </button>
+
+            <p class="form-error" id="formError" aria-live="polite"></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- FOOTER                                  -->
+  <!-- ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <!-- Monograma fundo -->
+    <div class="footer-bg-monogram" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="100,5 185,52.5 185,147.5 100,195 15,147.5 15,52.5" stroke="#C9A96E" stroke-width="1" fill="none"/>
+        <path d="M60 60L100 140L140 60" stroke="#C9A96E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M72 60L100 120L128 60" stroke="#C9A96E" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="container footer-inner">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg width="52" height="52" viewBox="0 0 44 44" fill="none">
+            <polygon points="22,2 40,12 40,32 22,42 4,32 4,12" stroke="#C9A96E" stroke-width="1.2" fill="none"/>
+            <path d="M13 13L22 31L31 13" stroke="#C9A96E" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16 13L22 25L28 13" stroke="#C9A96E" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+          </svg>
+        </div>
+        <h2 class="footer-name">Dra. Vanessa Vicente</h2>
+        <p class="footer-tagline">Saúde e Estética · Biomédica Esteta · Pina, Recife</p>
+      </div>
+
+      <div class="gold-separator" aria-hidden="true"></div>
+
+      <div class="footer-content">
+        <!-- Links -->
+        <nav class="footer-links" aria-label="Links rápidos">
+          <a href="#sobre">Sobre</a>
+          <a href="#procedimentos">Procedimentos</a>
+          <a href="#diferenciais">Diferenciais</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <!-- Social -->
+        <div class="footer-social">
+          <a href="https://instagram.com/dravanessavicente" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/5581982692248" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="gold-separator" aria-hidden="true"></div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Saúde e Estética Dra. Vanessa Vicente. Todos os direitos reservados.</p>
+        <p class="footer-credentials">Biomédica Esteta | Enfermeira | Recife-PE</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- BOTÃO WHATSAPP FLUTUANTE                -->
+  <!-- ═══════════════════════════════════════ -->
+  <a href="https://wa.me/5581982692248" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chamar no WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    <span class="whatsapp-tooltip">Chamar no WhatsApp</span>
+  </a>
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
